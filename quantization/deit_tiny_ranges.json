@@ -1,0 +1,798 @@
+{
+    "weights": {
+        "vit.embeddings.patch_embeddings.projection.weight": {
+            "min": -0.29608142375946045,
+            "max": 0.25846123695373535
+        },
+        "vit.encoder.layer.0.attention.attention.query.weight": {
+            "min": -0.4548929035663605,
+            "max": 0.4761011302471161
+        },
+        "vit.encoder.layer.0.attention.attention.key.weight": {
+            "min": -0.4059886038303375,
+            "max": 0.4276621639728546
+        },
+        "vit.encoder.layer.0.attention.attention.value.weight": {
+            "min": -0.4986695647239685,
+            "max": 0.5549046397209167
+        },
+        "vit.encoder.layer.0.attention.output.dense.weight": {
+            "min": -0.3261759281158447,
+            "max": 0.38661107420921326
+        },
+        "vit.encoder.layer.0.intermediate.dense.weight": {
+            "min": -0.559669554233551,
+            "max": 0.4070441722869873
+        },
+        "vit.encoder.layer.0.output.dense.weight": {
+            "min": -0.4186899960041046,
+            "max": 0.43223249912261963
+        },
+        "vit.encoder.layer.0.layernorm_before.weight": {
+            "min": 0.33350899815559387,
+            "max": 1.7800122499465942
+        },
+        "vit.encoder.layer.0.layernorm_after.weight": {
+            "min": -0.0008993122028186917,
+            "max": 2.6286118030548096
+        },
+        "vit.encoder.layer.1.attention.attention.query.weight": {
+            "min": -0.505061686038971,
+            "max": 0.4946318566799164
+        },
+        "vit.encoder.layer.1.attention.attention.key.weight": {
+            "min": -0.6778713464736938,
+            "max": 0.5934584140777588
+        },
+        "vit.encoder.layer.1.attention.attention.value.weight": {
+            "min": -0.26221367716789246,
+            "max": 0.29421958327293396
+        },
+        "vit.encoder.layer.1.attention.output.dense.weight": {
+            "min": -0.31683477759361267,
+            "max": 0.26385238766670227
+        },
+        "vit.encoder.layer.1.intermediate.dense.weight": {
+            "min": -0.47727087140083313,
+            "max": 0.3562467694282532
+        },
+        "vit.encoder.layer.1.output.dense.weight": {
+            "min": -0.41292762756347656,
+            "max": 0.42369380593299866
+        },
+        "vit.encoder.layer.1.layernorm_before.weight": {
+            "min": -0.0005748582188971341,
+            "max": 1.4061431884765625
+        },
+        "vit.encoder.layer.1.layernorm_after.weight": {
+            "min": 0.455264687538147,
+            "max": 1.7431691884994507
+        },
+        "vit.encoder.layer.2.attention.attention.query.weight": {
+            "min": -0.35098302364349365,
+            "max": 0.3149106502532959
+        },
+        "vit.encoder.layer.2.attention.attention.key.weight": {
+            "min": -0.40259239077568054,
+            "max": 0.4460420310497284
+        },
+        "vit.encoder.layer.2.attention.attention.value.weight": {
+            "min": -0.2582986056804657,
+            "max": 0.2565193772315979
+        },
+        "vit.encoder.layer.2.attention.output.dense.weight": {
+            "min": -0.20772850513458252,
+            "max": 0.21821138262748718
+        },
+        "vit.encoder.layer.2.intermediate.dense.weight": {
+            "min": -0.46471595764160156,
+            "max": 0.35460761189460754
+        },
+        "vit.encoder.layer.2.output.dense.weight": {
+            "min": -0.3455243706703186,
+            "max": 0.5370771288871765
+        },
+        "vit.encoder.layer.2.layernorm_before.weight": {
+            "min": 0.47861945629119873,
+            "max": 1.392438530921936
+        },
+        "vit.encoder.layer.2.layernorm_after.weight": {
+            "min": 0.2780703902244568,
+            "max": 1.8397812843322754
+        },
+        "vit.encoder.layer.3.attention.attention.query.weight": {
+            "min": -0.3247682750225067,
+            "max": 0.2648424208164215
+        },
+        "vit.encoder.layer.3.attention.attention.key.weight": {
+            "min": -0.418987900018692,
+            "max": 0.34129607677459717
+        },
+        "vit.encoder.layer.3.attention.attention.value.weight": {
+            "min": -0.25857335329055786,
+            "max": 0.22196955978870392
+        },
+        "vit.encoder.layer.3.attention.output.dense.weight": {
+            "min": -0.23679092526435852,
+            "max": 0.388763427734375
+        },
+        "vit.encoder.layer.3.intermediate.dense.weight": {
+            "min": -0.3520844280719757,
+            "max": 0.30372676253318787
+        },
+        "vit.encoder.layer.3.output.dense.weight": {
+            "min": -0.5349437594413757,
+            "max": 0.5776178240776062
+        },
+        "vit.encoder.layer.3.layernorm_before.weight": {
+            "min": 0.5670195817947388,
+            "max": 1.6657955646514893
+        },
+        "vit.encoder.layer.3.layernorm_after.weight": {
+            "min": 0.6482028961181641,
+            "max": 1.5848102569580078
+        },
+        "vit.encoder.layer.4.attention.attention.query.weight": {
+            "min": -0.25318044424057007,
+            "max": 0.25617867708206177
+        },
+        "vit.encoder.layer.4.attention.attention.key.weight": {
+            "min": -0.31134796142578125,
+            "max": 0.31425800919532776
+        },
+        "vit.encoder.layer.4.attention.attention.value.weight": {
+            "min": -0.21252650022506714,
+            "max": 0.22619609534740448
+        },
+        "vit.encoder.layer.4.attention.output.dense.weight": {
+            "min": -0.19513970613479614,
+            "max": 0.2321016788482666
+        },
+        "vit.encoder.layer.4.intermediate.dense.weight": {
+            "min": -0.326423317193985,
+            "max": 0.2928668260574341
+        },
+        "vit.encoder.layer.4.output.dense.weight": {
+            "min": -0.3327510952949524,
+            "max": 0.35385626554489136
+        },
+        "vit.encoder.layer.4.layernorm_before.weight": {
+            "min": 0.6230285167694092,
+            "max": 1.6687651872634888
+        },
+        "vit.encoder.layer.4.layernorm_after.weight": {
+            "min": 0.6478904485702515,
+            "max": 1.5840739011764526
+        },
+        "vit.encoder.layer.5.attention.attention.query.weight": {
+            "min": -0.2556135058403015,
+            "max": 0.2899966537952423
+        },
+        "vit.encoder.layer.5.attention.attention.key.weight": {
+            "min": -0.3416023850440979,
+            "max": 0.3134506344795227
+        },
+        "vit.encoder.layer.5.attention.attention.value.weight": {
+            "min": -0.21075589954853058,
+            "max": 0.22433918714523315
+        },
+        "vit.encoder.layer.5.attention.output.dense.weight": {
+            "min": -0.2394600808620453,
+            "max": 0.24366779625415802
+        },
+        "vit.encoder.layer.5.intermediate.dense.weight": {
+            "min": -0.3827950358390808,
+            "max": 0.3482871353626251
+        },
+        "vit.encoder.layer.5.output.dense.weight": {
+            "min": -0.351814329624176,
+            "max": 0.5128780603408813
+        },
+        "vit.encoder.layer.5.layernorm_before.weight": {
+            "min": 0.614356279373169,
+            "max": 1.5690231323242188
+        },
+        "vit.encoder.layer.5.layernorm_after.weight": {
+            "min": 0.676825225353241,
+            "max": 1.5725975036621094
+        },
+        "vit.encoder.layer.6.attention.attention.query.weight": {
+            "min": -0.24692483246326447,
+            "max": 0.24339760839939117
+        },
+        "vit.encoder.layer.6.attention.attention.key.weight": {
+            "min": -0.31822168827056885,
+            "max": 0.28834274411201477
+        },
+        "vit.encoder.layer.6.attention.attention.value.weight": {
+            "min": -0.2075442522764206,
+            "max": 0.26042741537094116
+        },
+        "vit.encoder.layer.6.attention.output.dense.weight": {
+            "min": -0.2552153170108795,
+            "max": 0.24823704361915588
+        },
+        "vit.encoder.layer.6.intermediate.dense.weight": {
+            "min": -0.36749449372291565,
+            "max": 0.2743581533432007
+        },
+        "vit.encoder.layer.6.output.dense.weight": {
+            "min": -0.5044035911560059,
+            "max": 0.5174758434295654
+        },
+        "vit.encoder.layer.6.layernorm_before.weight": {
+            "min": 0.7709929943084717,
+            "max": 1.4300951957702637
+        },
+        "vit.encoder.layer.6.layernorm_after.weight": {
+            "min": 0.7192574739456177,
+            "max": 1.7584846019744873
+        },
+        "vit.encoder.layer.7.attention.attention.query.weight": {
+            "min": -0.24343986809253693,
+            "max": 0.3102719783782959
+        },
+        "vit.encoder.layer.7.attention.attention.key.weight": {
+            "min": -0.3099735677242279,
+            "max": 0.35369399189949036
+        },
+        "vit.encoder.layer.7.attention.attention.value.weight": {
+            "min": -0.21755912899971008,
+            "max": 0.22771362960338593
+        },
+        "vit.encoder.layer.7.attention.output.dense.weight": {
+            "min": -0.19430747628211975,
+            "max": 0.21178369224071503
+        },
+        "vit.encoder.layer.7.intermediate.dense.weight": {
+            "min": -0.2495020180940628,
+            "max": 0.21685974299907684
+        },
+        "vit.encoder.layer.7.output.dense.weight": {
+            "min": -0.39101505279541016,
+            "max": 0.54625403881073
+        },
+        "vit.encoder.layer.7.layernorm_before.weight": {
+            "min": 0.7338049411773682,
+            "max": 1.3979482650756836
+        },
+        "vit.encoder.layer.7.layernorm_after.weight": {
+            "min": 0.8523619771003723,
+            "max": 2.1169593334198
+        },
+        "vit.encoder.layer.8.attention.attention.query.weight": {
+            "min": -0.2898423373699188,
+            "max": 0.3144100606441498
+        },
+        "vit.encoder.layer.8.attention.attention.key.weight": {
+            "min": -0.3299504816532135,
+            "max": 0.32127752900123596
+        },
+        "vit.encoder.layer.8.attention.attention.value.weight": {
+            "min": -0.2342500388622284,
+            "max": 0.19197161495685577
+        },
+        "vit.encoder.layer.8.attention.output.dense.weight": {
+            "min": -0.22814814746379852,
+            "max": 0.216171994805336
+        },
+        "vit.encoder.layer.8.intermediate.dense.weight": {
+            "min": -0.27260997891426086,
+            "max": 0.2481238692998886
+        },
+        "vit.encoder.layer.8.output.dense.weight": {
+            "min": -0.4414452016353607,
+            "max": 0.6565178036689758
+        },
+        "vit.encoder.layer.8.layernorm_before.weight": {
+            "min": 0.6130642890930176,
+            "max": 1.4362304210662842
+        },
+        "vit.encoder.layer.8.layernorm_after.weight": {
+            "min": 0.6712852716445923,
+            "max": 2.7850403785705566
+        },
+        "vit.encoder.layer.9.attention.attention.query.weight": {
+            "min": -0.23616386950016022,
+            "max": 0.19988225400447845
+        },
+        "vit.encoder.layer.9.attention.attention.key.weight": {
+            "min": -0.29115480184555054,
+            "max": 0.3056095838546753
+        },
+        "vit.encoder.layer.9.attention.attention.value.weight": {
+            "min": -0.22049345076084137,
+            "max": 0.19879603385925293
+        },
+        "vit.encoder.layer.9.attention.output.dense.weight": {
+            "min": -0.2701771557331085,
+            "max": 0.2537817060947418
+        },
+        "vit.encoder.layer.9.intermediate.dense.weight": {
+            "min": -0.280046671628952,
+            "max": 0.2424570620059967
+        },
+        "vit.encoder.layer.9.output.dense.weight": {
+            "min": -0.5768195390701294,
+            "max": 0.6003744006156921
+        },
+        "vit.encoder.layer.9.layernorm_before.weight": {
+            "min": 0.5678529143333435,
+            "max": 1.4580044746398926
+        },
+        "vit.encoder.layer.9.layernorm_after.weight": {
+            "min": 0.45034122467041016,
+            "max": 2.6040122509002686
+        },
+        "vit.encoder.layer.10.attention.attention.query.weight": {
+            "min": -0.17527475953102112,
+            "max": 0.18212048709392548
+        },
+        "vit.encoder.layer.10.attention.attention.key.weight": {
+            "min": -0.2589350938796997,
+            "max": 0.23747579753398895
+        },
+        "vit.encoder.layer.10.attention.attention.value.weight": {
+            "min": -0.2365514039993286,
+            "max": 0.23185011744499207
+        },
+        "vit.encoder.layer.10.attention.output.dense.weight": {
+            "min": -0.2595832943916321,
+            "max": 0.2897813618183136
+        },
+        "vit.encoder.layer.10.intermediate.dense.weight": {
+            "min": -0.2609665095806122,
+            "max": 0.2398209124803543
+        },
+        "vit.encoder.layer.10.output.dense.weight": {
+            "min": -0.7531384825706482,
+            "max": 0.535168468952179
+        },
+        "vit.encoder.layer.10.layernorm_before.weight": {
+            "min": 0.6392015218734741,
+            "max": 1.3670576810836792
+        },
+        "vit.encoder.layer.10.layernorm_after.weight": {
+            "min": 0.3885837197303772,
+            "max": 2.1643495559692383
+        },
+        "vit.encoder.layer.11.attention.attention.query.weight": {
+            "min": -0.18780605494976044,
+            "max": 0.167718306183815
+        },
+        "vit.encoder.layer.11.attention.attention.key.weight": {
+            "min": -0.2690050005912781,
+            "max": 0.27418723702430725
+        },
+        "vit.encoder.layer.11.attention.attention.value.weight": {
+            "min": -0.2428886592388153,
+            "max": 0.26189956068992615
+        },
+        "vit.encoder.layer.11.attention.output.dense.weight": {
+            "min": -0.4677199721336365,
+            "max": 0.5126345157623291
+        },
+        "vit.encoder.layer.11.intermediate.dense.weight": {
+            "min": -0.4089682102203369,
+            "max": 0.3021014332771301
+        },
+        "vit.encoder.layer.11.output.dense.weight": {
+            "min": -0.5829066038131714,
+            "max": 0.8221873044967651
+        },
+        "vit.encoder.layer.11.layernorm_before.weight": {
+            "min": 0.6931586861610413,
+            "max": 1.2687233686447144
+        },
+        "vit.encoder.layer.11.layernorm_after.weight": {
+            "min": 0.3075242340564728,
+            "max": 1.6417396068572998
+        },
+        "vit.layernorm.weight": {
+            "min": 0.2757590115070343,
+            "max": 2.291987180709839
+        },
+        "classifier.weight": {
+            "min": -0.18889814615249634,
+            "max": 0.2060057818889618
+        }
+    },
+    "activations": {
+        "vit.embeddings.patch_embeddings.projection": {
+            "min": -4.872611045837402,
+            "max": 4.635452747344971
+        },
+        "vit.encoder.layer.0.layernorm_before": {
+            "min": -4.606906414031982,
+            "max": 10.444245338439941
+        },
+        "vit.encoder.layer.0.attention.attention.key": {
+            "min": -5.331003665924072,
+            "max": 4.241198539733887
+        },
+        "vit.encoder.layer.0.attention.attention.value": {
+            "min": -7.1603827476501465,
+            "max": 7.818448066711426
+        },
+        "vit.encoder.layer.0.attention.attention.query": {
+            "min": -5.028892517089844,
+            "max": 5.5514397621154785
+        },
+        "vit.encoder.layer.0.attention.output.dense": {
+            "min": -3.9745469093322754,
+            "max": 3.356029748916626
+        },
+        "vit.encoder.layer.0.layernorm_after": {
+            "min": -12.276023864746094,
+            "max": 14.282118797302246
+        },
+        "vit.encoder.layer.0.intermediate.dense": {
+            "min": -9.774588584899902,
+            "max": 8.378628730773926
+        },
+        "vit.encoder.layer.0.output.dense": {
+            "min": -4.101807594299316,
+            "max": 3.983895778656006
+        },
+        "vit.encoder.layer.1.layernorm_before": {
+            "min": -5.7958574295043945,
+            "max": 6.350852012634277
+        },
+        "vit.encoder.layer.1.attention.attention.key": {
+            "min": -6.00951623916626,
+            "max": 5.525581359863281
+        },
+        "vit.encoder.layer.1.attention.attention.value": {
+            "min": -4.280848503112793,
+            "max": 5.1186041831970215
+        },
+        "vit.encoder.layer.1.attention.attention.query": {
+            "min": -6.347314834594727,
+            "max": 6.016950607299805
+        },
+        "vit.encoder.layer.1.attention.output.dense": {
+            "min": -1.9495006799697876,
+            "max": 2.724822998046875
+        },
+        "vit.encoder.layer.1.layernorm_after": {
+            "min": -5.797252655029297,
+            "max": 6.45420503616333
+        },
+        "vit.encoder.layer.1.intermediate.dense": {
+            "min": -6.899682521820068,
+            "max": 3.5229077339172363
+        },
+        "vit.encoder.layer.1.output.dense": {
+            "min": -2.6764769554138184,
+            "max": 1.837669014930725
+        },
+        "vit.encoder.layer.2.layernorm_before": {
+            "min": -7.78702974319458,
+            "max": 8.40419864654541
+        },
+        "vit.encoder.layer.2.attention.attention.key": {
+            "min": -6.983069896697998,
+            "max": 5.777026176452637
+        },
+        "vit.encoder.layer.2.attention.attention.value": {
+            "min": -3.619016647338867,
+            "max": 3.5555763244628906
+        },
+        "vit.encoder.layer.2.attention.attention.query": {
+            "min": -6.491978645324707,
+            "max": 6.7911224365234375
+        },
+        "vit.encoder.layer.2.attention.output.dense": {
+            "min": -2.0492606163024902,
+            "max": 1.464502215385437
+        },
+        "vit.encoder.layer.2.layernorm_after": {
+            "min": -5.6911702156066895,
+            "max": 5.320483684539795
+        },
+        "vit.encoder.layer.2.intermediate.dense": {
+            "min": -6.923230171203613,
+            "max": 2.829041004180908
+        },
+        "vit.encoder.layer.2.output.dense": {
+            "min": -1.6066186428070068,
+            "max": 1.5257482528686523
+        },
+        "vit.encoder.layer.3.layernorm_before": {
+            "min": -7.094717025756836,
+            "max": 6.998589038848877
+        },
+        "vit.encoder.layer.3.attention.attention.key": {
+            "min": -6.145421981811523,
+            "max": 5.072662830352783
+        },
+        "vit.encoder.layer.3.attention.attention.value": {
+            "min": -4.00812292098999,
+            "max": 4.342134952545166
+        },
+        "vit.encoder.layer.3.attention.attention.query": {
+            "min": -5.796271324157715,
+            "max": 5.375895977020264
+        },
+        "vit.encoder.layer.3.attention.output.dense": {
+            "min": -1.3031376600265503,
+            "max": 1.3822686672210693
+        },
+        "vit.encoder.layer.3.layernorm_after": {
+            "min": -8.456787109375,
+            "max": 7.639719486236572
+        },
+        "vit.encoder.layer.3.intermediate.dense": {
+            "min": -7.344566345214844,
+            "max": 3.3260040283203125
+        },
+        "vit.encoder.layer.3.output.dense": {
+            "min": -1.6196684837341309,
+            "max": 1.5988528728485107
+        },
+        "vit.encoder.layer.4.layernorm_before": {
+            "min": -5.837033748626709,
+            "max": 7.865878582000732
+        },
+        "vit.encoder.layer.4.attention.attention.key": {
+            "min": -4.622952938079834,
+            "max": 4.813124656677246
+        },
+        "vit.encoder.layer.4.attention.attention.value": {
+            "min": -4.507012367248535,
+            "max": 4.3043389320373535
+        },
+        "vit.encoder.layer.4.attention.attention.query": {
+            "min": -5.266567707061768,
+            "max": 5.241201877593994
+        },
+        "vit.encoder.layer.4.attention.output.dense": {
+            "min": -1.30005943775177,
+            "max": 1.336448311805725
+        },
+        "vit.encoder.layer.4.layernorm_after": {
+            "min": -10.31132984161377,
+            "max": 10.395633697509766
+        },
+        "vit.encoder.layer.4.intermediate.dense": {
+            "min": -8.690664291381836,
+            "max": 3.201789140701294
+        },
+        "vit.encoder.layer.4.output.dense": {
+            "min": -1.872207760810852,
+            "max": 1.3324952125549316
+        },
+        "vit.encoder.layer.5.layernorm_before": {
+            "min": -5.905198097229004,
+            "max": 7.059675216674805
+        },
+        "vit.encoder.layer.5.attention.attention.key": {
+            "min": -4.904354095458984,
+            "max": 4.846401214599609
+        },
+        "vit.encoder.layer.5.attention.attention.value": {
+            "min": -4.247735977172852,
+            "max": 4.227671146392822
+        },
+        "vit.encoder.layer.5.attention.attention.query": {
+            "min": -4.592098236083984,
+            "max": 4.88352632522583
+        },
+        "vit.encoder.layer.5.attention.output.dense": {
+            "min": -1.2969335317611694,
+            "max": 1.4721665382385254
+        },
+        "vit.encoder.layer.5.layernorm_after": {
+            "min": -11.721010208129883,
+            "max": 11.431119918823242
+        },
+        "vit.encoder.layer.5.intermediate.dense": {
+            "min": -8.501042366027832,
+            "max": 4.771376609802246
+        },
+        "vit.encoder.layer.5.output.dense": {
+            "min": -3.37211012840271,
+            "max": 3.691905975341797
+        },
+        "vit.encoder.layer.6.layernorm_before": {
+            "min": -7.262035846710205,
+            "max": 7.75154447555542
+        },
+        "vit.encoder.layer.6.attention.attention.key": {
+            "min": -4.530495643615723,
+            "max": 5.158987522125244
+        },
+        "vit.encoder.layer.6.attention.attention.value": {
+            "min": -4.904857158660889,
+            "max": 4.696361064910889
+        },
+        "vit.encoder.layer.6.attention.attention.query": {
+            "min": -5.169640064239502,
+            "max": 5.203656196594238
+        },
+        "vit.encoder.layer.6.attention.output.dense": {
+            "min": -1.2583858966827393,
+            "max": 2.876786947250366
+        },
+        "vit.encoder.layer.6.layernorm_after": {
+            "min": -12.167154312133789,
+            "max": 12.122185707092285
+        },
+        "vit.encoder.layer.6.intermediate.dense": {
+            "min": -7.430444717407227,
+            "max": 5.710978031158447
+        },
+        "vit.encoder.layer.6.output.dense": {
+            "min": -1.977964997291565,
+            "max": 4.203333377838135
+        },
+        "vit.encoder.layer.7.layernorm_before": {
+            "min": -8.0420560836792,
+            "max": 7.227826118469238
+        },
+        "vit.encoder.layer.7.attention.attention.key": {
+            "min": -4.759088516235352,
+            "max": 4.901954174041748
+        },
+        "vit.encoder.layer.7.attention.attention.value": {
+            "min": -3.7502455711364746,
+            "max": 3.7924556732177734
+        },
+        "vit.encoder.layer.7.attention.attention.query": {
+            "min": -5.035939693450928,
+            "max": 5.646042346954346
+        },
+        "vit.encoder.layer.7.attention.output.dense": {
+            "min": -1.240209698677063,
+            "max": 1.7160840034484863
+        },
+        "vit.encoder.layer.7.layernorm_after": {
+            "min": -15.013525009155273,
+            "max": 14.351357460021973
+        },
+        "vit.encoder.layer.7.intermediate.dense": {
+            "min": -8.611364364624023,
+            "max": 5.215007305145264
+        },
+        "vit.encoder.layer.7.output.dense": {
+            "min": -2.292471408843994,
+            "max": 3.2661736011505127
+        },
+        "vit.encoder.layer.8.layernorm_before": {
+            "min": -7.671290397644043,
+            "max": 6.935196399688721
+        },
+        "vit.encoder.layer.8.attention.attention.key": {
+            "min": -5.261162281036377,
+            "max": 5.028675079345703
+        },
+        "vit.encoder.layer.8.attention.attention.value": {
+            "min": -4.563830852508545,
+            "max": 4.342541217803955
+        },
+        "vit.encoder.layer.8.attention.attention.query": {
+            "min": -5.580408573150635,
+            "max": 5.555238246917725
+        },
+        "vit.encoder.layer.8.attention.output.dense": {
+            "min": -1.8557794094085693,
+            "max": 2.040398359298706
+        },
+        "vit.encoder.layer.8.layernorm_after": {
+            "min": -20.56634521484375,
+            "max": 21.535985946655273
+        },
+        "vit.encoder.layer.8.intermediate.dense": {
+            "min": -12.782798767089844,
+            "max": 7.192243576049805
+        },
+        "vit.encoder.layer.8.output.dense": {
+            "min": -2.7697134017944336,
+            "max": 4.2148847579956055
+        },
+        "vit.encoder.layer.9.layernorm_before": {
+            "min": -7.042189598083496,
+            "max": 7.707453727722168
+        },
+        "vit.encoder.layer.9.attention.attention.key": {
+            "min": -5.223873615264893,
+            "max": 4.921409606933594
+        },
+        "vit.encoder.layer.9.attention.attention.value": {
+            "min": -4.358633518218994,
+            "max": 4.475962162017822
+        },
+        "vit.encoder.layer.9.attention.attention.query": {
+            "min": -4.904307842254639,
+            "max": 4.722627639770508
+        },
+        "vit.encoder.layer.9.attention.output.dense": {
+            "min": -1.3800323009490967,
+            "max": 1.387279748916626
+        },
+        "vit.encoder.layer.9.layernorm_after": {
+            "min": -15.12545108795166,
+            "max": 19.933809280395508
+        },
+        "vit.encoder.layer.9.intermediate.dense": {
+            "min": -11.18068790435791,
+            "max": 6.513552665710449
+        },
+        "vit.encoder.layer.9.output.dense": {
+            "min": -3.7098941802978516,
+            "max": 4.620299816131592
+        },
+        "vit.encoder.layer.10.layernorm_before": {
+            "min": -6.44657039642334,
+            "max": 6.0941691398620605
+        },
+        "vit.encoder.layer.10.attention.attention.key": {
+            "min": -3.918653726577759,
+            "max": 4.6429877281188965
+        },
+        "vit.encoder.layer.10.attention.attention.value": {
+            "min": -4.540210247039795,
+            "max": 4.380880832672119
+        },
+        "vit.encoder.layer.10.attention.attention.query": {
+            "min": -3.9238109588623047,
+            "max": 4.236884117126465
+        },
+        "vit.encoder.layer.10.attention.output.dense": {
+            "min": -1.1846107244491577,
+            "max": 1.2351289987564087
+        },
+        "vit.encoder.layer.10.layernorm_after": {
+            "min": -9.512480735778809,
+            "max": 15.329069137573242
+        },
+        "vit.encoder.layer.10.intermediate.dense": {
+            "min": -10.019325256347656,
+            "max": 5.272623062133789
+        },
+        "vit.encoder.layer.10.output.dense": {
+            "min": -3.635531425476074,
+            "max": 5.290935516357422
+        },
+        "vit.encoder.layer.11.layernorm_before": {
+            "min": -7.552075386047363,
+            "max": 6.077000141143799
+        },
+        "vit.encoder.layer.11.attention.attention.key": {
+            "min": -4.704202175140381,
+            "max": 4.8103132247924805
+        },
+        "vit.encoder.layer.11.attention.attention.value": {
+            "min": -4.674929141998291,
+            "max": 4.244286060333252
+        },
+        "vit.encoder.layer.11.attention.attention.query": {
+            "min": -4.427881240844727,
+            "max": 3.72296142578125
+        },
+        "vit.encoder.layer.11.attention.output.dense": {
+            "min": -1.2105923891067505,
+            "max": 4.750416278839111
+        },
+        "vit.encoder.layer.11.layernorm_after": {
+            "min": -8.258249282836914,
+            "max": 8.037874221801758
+        },
+        "vit.encoder.layer.11.intermediate.dense": {
+            "min": -8.89908218383789,
+            "max": 4.076122283935547
+        },
+        "vit.encoder.layer.11.output.dense": {
+            "min": -3.8042047023773193,
+            "max": 5.245759010314941
+        },
+        "vit.layernorm": {
+            "min": -10.267776489257812,
+            "max": 11.028162956237793
+        },
+        "classifier": {
+            "min": -4.377544403076172,
+            "max": 8.183027267456055
+        }
+    }
+}
